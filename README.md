@@ -2,7 +2,19 @@
 
 An enhanced Car Journey for the ZX Spectrum Next. You hire a vehicle and drive it between fifteen towns of Britain in 1983. On the higher levels you live from contracts: collect goods, deliver them in time, pay for the hire, the petrol, the fines and the repairs, and make 100000 pounds before the year is over.
 
-It is a new engine for the game that Five Ways Software made and Heinemann published. It plays from your own copy of the original tape, and has none of it inside. Every picture is new pixel art, in 256x192 and up to 256 colours.
+It is a new engine for the game that Five Ways Software made and Heinemann published. It plays from your own copy of the original tape, and has none of it inside. Every picture is new pixel art, in 256x192 and up to 256 colours. The start-up and the tools are from [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/title.png" width="256" height="192" alt="The title: a red car, an estate car and two vans on a motorway at sunrise"> <img src="docs/screenshots/drive.png" width="256" height="192" alt="On the M6 in a high wind: the dashboard, a limit of 60 and the map of Britain"> <img src="docs/screenshots/delivered.png" width="256" height="192" alt="The driver hands a parcel to a shopkeeper">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Car Journey Enhancer](https://spun.nextbestnetwork.com/catalogue/kvsyl0). On a Next with SPUN:
+
+```
+.spun get kvsyl0
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/kvsyl0/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/car_journey](https://www.stalepixels.com/dev/spooge/car_journey/).
 
 ## What you need
 
