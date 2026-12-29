@@ -1,0 +1,8 @@
+# The original is not on the card: the program gets it from the NBN server, at
+# real speed, then goes on to the title.
+put $CAR_GAME/build/$CAR_BUILD/CarJourney.nex /CAR/CAR.NEX
+autostart CD "/CAR"
+autostart .nexload CAR.NEX
+live cdn.nextbestnetwork.com
+seconds 45
+snap 14 20 26 32 38 44

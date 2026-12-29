@@ -1,0 +1,27 @@
+# The screens on level four: title, level, home, vehicles, contracts, the road,
+# a message, the account. CAR_GAME: the folder of the project. CAR_BUILD: debug or
+# release. build/next/tape.tzx: a copy of the original, because put takes no spaces.
+put $CAR_GAME/build/$CAR_BUILD/CarJourney.nex /CAR/CAR.NEX
+put $CAR_GAME/build/next/tape.tzx /CAR/TAPE.TZX
+autostart CD "/CAR"
+autostart MOVE "TAPE.TZX" TO "Car Journey.tzx"
+autostart .nexload CAR.NEX
+no-network
+mame -nothrottle
+keytiming 0.12 0.1 0.1
+seconds 58
+key 14 {SPACE}{SPACE}{SPACE}
+key 17 {ENTER}
+key 20 {SPACE}{SPACE}
+key 22 {ENTER}
+key 26 {SPACE}
+key 29 {ENTER}
+key 32 0
+key 36 {ENTER}
+key 38 1
+key 43 {ENTER}
+key 45 {SPACE}
+key 47 222222
+key 52 4
+key 55 {SPACE}{SPACE}{SPACE}{SPACE}
+snap 9 13 16 19 21.5 25 28 31 35 37.5 41 44 46.5 51 54 57.5

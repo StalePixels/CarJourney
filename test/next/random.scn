@@ -1,0 +1,9 @@
+# The program with random.lua as its player. random.sh runs it.
+put $CAR_GAME/build/$CAR_BUILD/CarJourney.nex /CAR/CAR.NEX
+put $CAR_GAME/build/next/tape.tzx /CAR/TAPE.TZX
+autostart CD "/CAR"
+autostart MOVE "TAPE.TZX" TO "Car Journey.tzx"
+autostart .nexload CAR.NEX
+no-network
+mame -nothrottle
+seconds 200

@@ -1,0 +1,21 @@
+# A drive on level two at the pace of the game: the pump, the sign of a limit,
+# the needle, the car on the map. pace.lua is its probe.
+put $CAR_GAME/build/$CAR_BUILD/CarJourney.nex /CAR/CAR.NEX
+put $CAR_GAME/build/next/tape.tzx /CAR/TAPE.TZX
+autostart CD "/CAR"
+autostart MOVE "TAPE.TZX" TO "Car Journey.tzx"
+autostart .nexload CAR.NEX
+no-network
+mame -nothrottle
+keytiming 0.12 0.1 0.1
+seconds 75
+key 14 {SPACE}
+key 15 {ENTER}
+key 18 {ENTER}
+key 22 {ENTER}
+key 24 1
+key 30 {ENTER}
+key 33 {SPACE}
+key 46 222222222222222
+key 60 7
+snap 28 47 50 53 57 59.5 62 66 74
